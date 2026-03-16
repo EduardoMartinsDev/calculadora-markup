@@ -1,0 +1,15 @@
+# Build
+dist/
+build/
+*.spec
+
+# Icone gerado
+icon.ico
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
